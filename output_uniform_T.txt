@@ -1,0 +1,89 @@
+Restricted license - for non-production use only - expires 2027-11-29
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Optimize a model with 136 rows, 505 columns and 1576 nonzeros (Max)
+Model fingerprint: 0xce18b977
+Model has 1 linear objective coefficients
+Variable types: 449 continuous, 56 integer (56 binary)
+Coefficient statistics:
+  Matrix range     [6e-01, 4e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [4e+00, 4e+00]
+
+Found heuristic solution: objective -0.0000000
+Presolve time: 0.00s
+Presolved: 136 rows, 505 columns, 1576 nonzeros
+Variable types: 449 continuous, 56 integer (56 binary)
+
+Root relaxation: objective 1.000000e+00, 271 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    1.00000    0   56   -0.00000    1.00000      -     -    0s
+H    0     0                       0.6363636    1.00000  57.1%     -    0s
+H    0     0                       0.7000000    0.75758  8.23%     -    0s
+     0     0    0.75758    0   49    0.70000    0.75758  8.23%     -    0s
+     0     0    0.72727    0   42    0.70000    0.72727  3.90%     -    0s
+     0     0    0.72727    0   46    0.70000    0.72727  3.90%     -    0s
+     0     0    0.72727    0   46    0.70000    0.72727  3.90%     -    0s
+     0     0    0.72727    0   46    0.70000    0.72727  3.90%     -    0s
+     0     2    0.72727    0   45    0.70000    0.72727  3.90%     -    0s
+
+Cutting planes:
+  Gomory: 26
+  MIR: 4
+  Mixing: 2
+  Flow cover: 16
+  Relax-and-lift: 38
+
+Explored 1794 nodes (46770 simplex iterations) in 0.60 seconds (0.53 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 3: 0.7 0.636364 -0 
+No other solutions better than 0.7
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.000000000000e-01, best bound 7.000000000000e-01, gap 0.0000%
+
+ --------------------------------------------------------
+
+Optimal Concurrent Flow Scale (theta): 0.7000
+
+Optimal Topology (Edges to build):
+Link 0 -> 2
+Link 0 -> 4
+Link 0 -> 5
+Link 0 -> 6
+Link 1 -> 2
+Link 1 -> 4
+Link 1 -> 6
+Link 1 -> 7
+Link 2 -> 1
+Link 2 -> 3
+Link 2 -> 4
+Link 2 -> 7
+Link 3 -> 2
+Link 3 -> 4
+Link 3 -> 5
+Link 3 -> 6
+Link 4 -> 0
+Link 4 -> 1
+Link 4 -> 3
+Link 4 -> 5
+Link 5 -> 0
+Link 5 -> 1
+Link 5 -> 3
+Link 5 -> 7
+Link 6 -> 0
+Link 6 -> 1
+Link 6 -> 3
+Link 6 -> 7
+Link 7 -> 0
+Link 7 -> 2
+Link 7 -> 5
+Link 7 -> 6

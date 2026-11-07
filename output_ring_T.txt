@@ -1,0 +1,98 @@
+Restricted license - for non-production use only - expires 2027-11-29
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 10.0 (19045.2))
+
+CPU model: Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 6 physical cores, 12 logical processors, using up to 12 threads
+
+Optimize a model with 136 rows, 505 columns and 1528 nonzeros (Max)
+Model fingerprint: 0x545b132d
+Model has 1 linear objective coefficients
+Variable types: 449 continuous, 56 integer (56 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 4e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [4e+00, 4e+00]
+
+Found heuristic solution: objective -0.0000000
+Presolve time: 0.00s
+Presolved: 136 rows, 505 columns, 1528 nonzeros
+Variable types: 449 continuous, 56 integer (56 binary)
+
+Root relaxation: objective 6.250000e-01, 326 iterations, 0.01 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    0.62500    0    6   -0.00000    0.62500      -     -    0s
+H    0     0                       0.5714286    0.62500  9.38%     -    0s
+H    0     0                       0.6000000    0.62500  4.17%     -    0s
+     0     0    0.62500    0   14    0.60000    0.62500  4.17%     -    0s
+H    0     0                       0.6041667    0.62500  3.45%     -    0s
+     0     0    0.62500    0   23    0.60417    0.62500  3.45%     -    0s
+     0     0    0.62500    0    8    0.60417    0.62500  3.45%     -    0s
+     0     0    0.62500    0   24    0.60417    0.62500  3.45%     -    0s
+     0     0    0.62500    0    4    0.60417    0.62500  3.45%     -    0s
+H    0     0                       0.6071429    0.62500  2.94%     -    0s
+     0     0    0.62500    0    8    0.60714    0.62500  2.94%     -    0s
+     0     0    0.62500    0   20    0.60714    0.62500  2.94%     -    0s
+     0     0    0.62500    0   10    0.60714    0.62500  2.94%     -    0s
+     0     0    0.62500    0   10    0.60714    0.62500  2.94%     -    0s
+     0     0    0.62500    0   10    0.60714    0.62500  2.94%     -    0s
+     0     0    0.62500    0   10    0.60714    0.62500  2.94%     -    0s
+     0     0    0.62500    0   10    0.60714    0.62500  2.94%     -    0s
+     0     0    0.62500    0    6    0.60714    0.62500  2.94%     -    0s
+     0     2    0.62500    0    6    0.60714    0.62500  2.94%     -    0s
+H  123   146                       0.6111111    0.62500  2.27%  12.1    0s
+
+Cutting planes:
+  MIR: 32
+  Flow cover: 13
+  Inf proof: 29
+
+Explored 1270 nodes (23673 simplex iterations) in 0.36 seconds (0.27 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 6: 0.611111 0.607143 0.604167 ... -0
+No other solutions better than 0.611111
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 6.111111111111e-01, best bound 6.111111111111e-01, gap 0.0000%
+
+ --------------------------------------------------------
+
+Optimal Concurrent Flow Scale (theta): 0.6111
+
+Optimal Topology (Edges to build):
+Link 0 -> 1
+Link 0 -> 3
+Link 0 -> 6
+Link 0 -> 7
+Link 1 -> 2
+Link 1 -> 3
+Link 1 -> 4
+Link 1 -> 7
+Link 2 -> 0
+Link 2 -> 3
+Link 2 -> 4
+Link 2 -> 5
+Link 3 -> 1
+Link 3 -> 2
+Link 3 -> 4
+Link 3 -> 5
+Link 4 -> 2
+Link 4 -> 3
+Link 4 -> 5
+Link 4 -> 6
+Link 5 -> 0
+Link 5 -> 4
+Link 5 -> 6
+Link 5 -> 7
+Link 6 -> 0
+Link 6 -> 1
+Link 6 -> 5
+Link 6 -> 7
+Link 7 -> 0
+Link 7 -> 1
+Link 7 -> 2
+Link 7 -> 6
