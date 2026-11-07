@@ -54,7 +54,7 @@ T= generate_hose_traffic_matrix()
 model = gp.Model("8x8_Topology")
 
 
-nodes = range(8)  # Nodes 0 through 7
+nodes = range(8)
 
 ###################### VARIABLES ######################
 
@@ -132,6 +132,7 @@ model.optimize()
 
 
 if model.status == GRB.OPTIMAL:
+    print(f"\n --------------------------------------------------------")
     print(f"\nOptimal Concurrent Flow Scale (theta): {theta.X:.4f}")
     
     print("\nOptimal Topology (Edges to build):")
